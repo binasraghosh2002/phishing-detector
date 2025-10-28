@@ -1,0 +1,55 @@
+# ==========================================
+# 🐍 Python / FastAPI backend ignores
+# ==========================================
+
+venv/
+ENV/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.env
+.env*
+*.log
+logs/
+*.sqlite3
+
+# ==========================================
+# ⚛️ Frontend (React / HTML / JS) ignores
+# ==========================================
+
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+package-lock.json
+
+# ==========================================
+# 🧰 VS Code / Editor files
+# ==========================================
+
+.vscode/
+.idea/
+*.code-workspace
+
+# ==========================================
+# 🪣 OS-specific junk files
+# ==========================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# 🧪 Dataset / Models
+# ==========================================
+
+*.csv
+*.xlsx
+*.h5
+*.pkl
+*.joblib
+*.sav
+datasets/
+models/
